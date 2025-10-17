@@ -103,7 +103,7 @@ sensor1,23.7
 
 All new data will be automatically saved to PostgreSQL and broadcasted to WebSocket clients.
 
-## Просмотр данных в PostgreSQL
+## Viewing Data in PostgreSQL
 
 Connect to the database inside Docker:
 
