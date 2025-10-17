@@ -1,0 +1,39 @@
+# ------------------
+# Go
+# ------------------
+/bin/
+/pkg/
+/*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go modules
+go.sum
+
+# ------------------
+# IDE / Editor
+# ------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# ------------------
+# Logs
+# ------------------
+*.log
+
+# ------------------
+# Environment
+# ------------------
+.env
+
+# ------------------
+# Docker
+# ------------------
+docker-compose.override.yml
+**/tmp/
+**/cache/
